@@ -1,0 +1,243 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.selector-for-some-widget {
+  box-sizing: content-box;
+}
+body
+{
+    font-family: sans-serif;
+    background-color: rgb(224, 233, 250);
+}
+#nav-bar
+{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.navbar
+{
+    background-image: linear-gradient(to right,#0a080a,#f04bd7);
+    padding: 0 !important;
+}
+.navbar-brand image
+{
+    padding-left: 20px;
+}
+.navbar-nav li a
+{
+    color: #fff !important;
+    font-weight: 600;
+    float: right;
+    text-align: left;
+}
+.navbar-nav dropdown button
+{
+    color: #fff !important;
+    font-weight: 600;
+    float: right;
+    text-align: left;
+}
+.navbar-toggler
+{
+    outline: none;
+    color: #fff !important;
+    font-weight: 600;
+}
+
+/* menu section */
+.menu_div1
+{
+    background-color: white;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+ /* Carousel section */
+.carousel_div
+{
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* offers section */
+.offer-divx
+{
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* Auto Carousel section */
+.autocarousel-div
+{
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* product section */
+.product-div
+{
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* new user section */
+.newuser-div
+{
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* object fit section */
+.ojectfit-div
+{
+    background-color: white;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 170px;
+    overflow: auto;
+}
+.ojectfit-div img
+{
+    animation: marquee-animation 5s linear infinite;
+}
+
+@keyframes marquee-animation
+ {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+ }
+ .offer-div
+ {
+    display: flex;
+ }
+ .offer-div1
+ {
+    padding: 40px;
+    background-color: orange;
+ }
+ .offer-div1 h2
+ {
+    font-size: 25px;
+    font-weight: bold;
+    color: #68035c;
+ }
+ .offer-div1 h1
+ {
+    text-shadow: 5px 5px 10px #f3d985;
+    font-weight: bolder;
+    color: #68035c;
+ }
+ .offer-div1 button
+ {
+    padding-top: 10px;padding-bottom: 10px;
+    padding-left: 10px;padding-right: 10px;
+    border-radius: 10px;
+    font-weight: bolder;
+    font-size: 20px;
+    border: none;
+ }
+.offer-div2
+ {
+    padding-left: 45px;
+    padding-right: 45px;
+    padding-top: 10px;
+    background-image: linear-gradient(to right,#e224f4,#68035c);
+ }
+ /*vertical nav section */
+ #vertical-nav
+ {
+    margin-top: 20px;
+ }
+ #vertical-nav h1
+ {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 30px;
+ }
+.vnav-main
+{
+    background-color: white;
+    margin-top: 20px;
+    display: flex;
+}
+/* .verticalnav-div1
+{
+    position:sticky
+} */
+.verticalnav-div2
+{
+    padding-left: 15px;
+    background-color: bisque;
+    overflow-y: auto;
+    overflow-x: auto;
+}
+
+/* footer section */
+.main-foot
+{
+    background-color: white;
+    margin-top: 20px;
+}
+.first-foot
+{
+    text-align: center;
+    font-size: large;
+    background-color: rgb(27, 84, 87);
+}
+.first-foot a
+{
+    color: white;
+    text-decoration: none;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.second-foot
+{
+    background-color:#142122;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.second-foot h5
+{
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: rgb(37, 214, 246);
+    padding-top: 20px;
+}
+.second-foot a
+{
+    font-size: small;
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.third-foot
+{
+    background-color:#1d3d3f;
+    text-align: center;
+}
+.third-foot a
+{
+    color: white;
+    text-decoration: none;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-right: 30px;
+    font-size: small;
+    font-weight: bold;
+}
+.third-foot h6
+{
+    color: white;
+    font-size: smaller;
+    padding: 10px;
+}
